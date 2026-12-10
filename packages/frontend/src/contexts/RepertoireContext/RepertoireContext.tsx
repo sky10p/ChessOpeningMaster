@@ -316,11 +316,11 @@ export const RepertoireContextProvider: React.FC<
     goToMove,
   ]);
 
-  const initBoard = () => {
+  const initBoard = useCallback(() => {
     const newChess = new Chess();
     setCurrentMove(moveHistory);
     setChess(newChess);
-  };
+  }, [moveHistory]);
 
   const rotateBoard = () => {
     setOrientation((prev) => (prev === "white" ? "black" : "white"));

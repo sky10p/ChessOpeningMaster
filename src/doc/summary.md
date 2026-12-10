@@ -150,7 +150,7 @@ Notes:
 - Frontend default dev port: `3002`
 - Backend default port: `3001`
 - Database: MongoDB
-- Package manager and workspace toolchain: Yarn + Lerna
+- Package manager and workspace toolchain: Yarn workspaces
 
 ## If you need deeper technical detail
 

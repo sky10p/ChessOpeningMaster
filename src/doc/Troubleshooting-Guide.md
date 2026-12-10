@@ -139,7 +139,7 @@ await waitFor(() => {
 
 ### Development Environment Issues
 
-#### Lerna/Yarn Workspace Problems
+#### Yarn Workspace Problems
 **Error**: Packages not finding dependencies
 
 **Solution**:
@@ -307,7 +307,7 @@ yarn workspace @chess-opening-master/frontend add package-name
 - `packages/frontend/src/__mocks__/chess.js.ts` - Chess.js mock
 - `packages/common/src/types/MoveVariantNode.ts` - Move node implementation
 - `tsconfig.base.json` - TypeScript configuration
-- `lerna.json` - Monorepo configuration
+- Root `package.json` - Yarn workspace configuration
 
 ### Key Functions to Understand
 - `buildMovePath()` - Creates move sequences

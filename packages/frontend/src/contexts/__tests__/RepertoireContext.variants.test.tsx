@@ -477,12 +477,14 @@ describe("RepertoireContext - Enhanced Functionality", () => {
       });
 
       expect(result.current.orientation).toBe("white");
+      const initBoard = result.current.initBoard;
 
       await act(async () => {
         result.current.rotateBoard();
       });
 
       expect(result.current.orientation).toBe("black");
+      expect(result.current.initBoard).toBe(initBoard);
 
       await act(async () => {
         result.current.rotateBoard();
