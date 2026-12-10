@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-ChessKeep is a monorepo application for managing chess opening repertoires. It uses Lerna with Yarn workspaces and contains three packages: frontend, backend, and common.
+ChessKeep is a monorepo application for managing chess opening repertoires. It uses Yarn workspaces and contains three packages: frontend, backend, and common.
 
 ## Tech Stack
 
@@ -235,7 +235,7 @@ mongodb://localhost:27017/chess_opening_master
 
 ## Important Files
 
-- `lerna.json` - Lerna configuration (npm client: yarn)
+- `package.json` - Yarn workspace and shared script configuration
 - `tsconfig.base.json` - Base TypeScript configuration
 - `docker-compose.yml` - MongoDB container setup
 - `packages/*/jest.config.js` - Jest configurations per package
