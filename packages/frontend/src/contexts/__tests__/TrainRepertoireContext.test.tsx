@@ -144,17 +144,17 @@ describe("TrainRepertoireContext", () => {
     const variants: Variant[] = [createVariant("Line A", [e4, e5, nf3])];
     const stableChess = { fen: () => "start-fen" };
     const initBoardMock = jest.fn();
-    const allowedMovesSpy = jest
+    jest
       .spyOn(trainRepertoireContextUtils, "getAllowedMovesFromTrainVariants")
       .mockReturnValue([]);
 
     mockedUseRepertoireContext.mockImplementation(() => {
       const [currentMoveNode, setCurrentMoveNode] = React.useState(rootNode);
 
-      const initBoard = () => {
+      const initBoard = React.useCallback(() => {
         initBoardMock();
         setCurrentMoveNode(rootNode);
-      };
+      }, [rootNode, setCurrentMoveNode]);
 
       return {
         repertoireId: "rep-1",
@@ -216,10 +216,10 @@ describe("TrainRepertoireContext", () => {
         setCurrentMoveNode(node);
       };
 
-      const initBoard = () => {
+      const initBoard = React.useCallback(() => {
         initBoardMock();
         setCurrentMoveNode(rootNode);
-      };
+      }, [rootNode, setCurrentMoveNode]);
 
       triggerMove = goToMove;
 
